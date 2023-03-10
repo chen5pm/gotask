@@ -12,7 +12,7 @@ declare(strict_types=1);
 namespace Hyperf\GoTask;
 
 use Hyperf\GoTask\Exception\InvalidGoTaskConnectionException;
-use Hyperf\Utils\Context;
+use Hyperf\Context\Context;
 
 /**
  * Class SocketGoTask uses sockets to communicate.

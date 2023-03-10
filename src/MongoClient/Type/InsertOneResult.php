@@ -20,7 +20,7 @@ class InsertOneResult implements \MongoDB\BSON\Unserializable
      */
     private $insertedId;
 
-    public function bsonUnserialize(array $data)
+    public function bsonUnserialize(array $data): void
     {
         $this->insertedId = $data['insertedid'];
     }

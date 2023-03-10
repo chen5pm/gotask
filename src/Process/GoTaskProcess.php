@@ -19,7 +19,7 @@ use Swoole\Server;
 
 class GoTaskProcess extends AbstractProcess
 {
-    public $enableCoroutine = true;
+    public bool $enableCoroutine = true;
 
     /**
      * @var DomainConfig
