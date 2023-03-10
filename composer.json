@@ -37,6 +37,8 @@
         "phpstan/phpstan": "^0.12",
         "swoole/ide-helper": "^4.5"
     },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "config": {
         "sort-packages": true
     },
