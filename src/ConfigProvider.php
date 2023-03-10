@@ -28,7 +28,7 @@ class ConfigProvider
             'commands' => [
             ],
             'processes' => [
-                GoTaskProcess::class,
+//                GoTaskProcess::class,
             ],
             'listeners' => [
                 CommandListener::class,
