@@ -26,7 +26,7 @@
     },
     "require-dev": {
         "ext-mongodb": "*",
-        "friendsofphp/php-cs-fixer": "^2.14",
+        "friendsofphp/php-cs-fixer": "^2.14 || ^3.0",
         "hyperf/config": "^3.0.0",
         "hyperf/di": "^3.0.0",
         "hyperf/framework": "^3.0.0",
